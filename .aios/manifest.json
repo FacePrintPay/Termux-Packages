@@ -1,17 +1,20 @@
 {
-  "project": "termux-packages",
-  "tagline": "AI OS runtime",
-  "ai_os": true,
-  "layers": {
-    "ui": ["TypeScript", "HTML", "CSS"],
-    "orchestration": ["Python", "Agent loops", "Memory", "Model routing"],
-    "system_engine": ["C++", "Rust", "Vector DB", "LLM runtime"],
-    "kernel_core": ["C", "Assembly", "HAL", "MMU"]
+  "service": "Termux-Packages",
+  "repo": "FacePrintPay/Termux-Packages",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": true,
+  "upstream_repo": "pkgforge-dev/Termux-Packages",
+  "original_developer": "pkgforge-dev",
+  "vertical_layer": "LAYER_0_KERNEL_MESH",
+  "schema_role": "Core AIOS control plane & Termux-to-Cloud routing substrate.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=Termux-Packages&repo=FacePrintPay/Termux-Packages",
+  "system_graph_webview": "https://github.io?node=Termux-Packages&repo=FacePrintPay/Termux-Packages",
+  "stack": {
+    "HTML": 4,
+    "SQL": 1,
+    "Shell": 2
   },
-  "agents": [
-    "Security controls",
-    "Memory orchestration",
-    "Tool routing",
-    "Governed execution"
-  ]
+  "updated_at": "2026-12-16T12:58:17Z"
 }
